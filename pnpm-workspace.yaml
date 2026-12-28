@@ -5,3 +5,5 @@ allowBuilds:
 overrides:
   # optional peer of vite
   esbuild: ^0.28.1
+  # mermaid 12 pins the previous minor
+  katex: ^0.18.2
